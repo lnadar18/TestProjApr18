@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ClosedOpportunity__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates whether related opportunities should be moved to Closed Won or restored to the previous stage.</description>
+    <inlineHelpText>Check to move related opportunities to Closed Won; uncheck to restore their prior stage.</inlineHelpText>
+    <label>Closed Opportunity</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>
